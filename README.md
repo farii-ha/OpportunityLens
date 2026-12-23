@@ -1,26 +1,56 @@
 # OpportunityLens
-Student Opportunity Accessibility & Eligibility Analyzer
+### Student Opportunity Accessibility & Eligibility Analyzer
 
-**Fareeha Gulzar | BS Information Technology | Emerson University, Multan**
+Developed by Fareeha Gulzar | BS Information Technology | Emerson University, Multan
 
-## Project idea
-Students often come across opportunities they qualify for but cannot attend due to location, program fees or schedule. This project explores a simple way to check academic eligibility and practical accessibility together.
+## Project Overview
 
-## What it does
-- Checks minimum semester and CGPA.
-- Calculates a match score out of 100 for eligible opportunities.
-- Identifies common accessibility barriers.
-- Compares alternative scenarios.
-- Filters and ranks sample opportunities and exports a CSV report.
+OpportunityLens is a data-driven prototype designed to help students evaluate opportunities based on academic eligibility, location, budget, and availability.
 
-## How to run
-Open `OpportunityLens_Dashboard.html` in Chrome or another modern browser. No installation or API key is needed. For the Python analysis, upload `OpportunityLens_Analysis.ipynb` to Google Colab and run all cells.
+## Live Demo
 
-## Tools
+[Explore OpportunityLens](https://farii-ha.github.io/OpportunityLens/)
+
+## Key Features
+
+- Academic eligibility assessment
+- Rule-based compatibility scoring
+- Accessibility barrier analysis
+- Interactive dashboard
+- What-if scenario analysis
+- CSV report export
+
+## Project Screenshots
+
+### Interactive Dashboard
+
+![Dashboard](Dashboard.jpg)
+
+### Opportunity Matching Results
+
+![Matching Results](Matching_Results.jpg)
+
+### Python Data Analysis
+
+![Python Analysis](Python_Analysis.jpg)
+
+## Technologies Used
+
 Python, Pandas, Matplotlib, HTML, CSS and JavaScript.
 
-## Dataset and limitations
-The 24 opportunity records are fictional and used for demonstration. The score is calculated using four equally weighted rules. It does not predict selection or acceptance. Program fees do not include travel or accommodation. The next improvement would be to include verified opportunities and application deadlines.
+## How to Run
 
-## Development note
+- Open index.html in a web browser.
+- Run OpportunityLens_Analysis.ipynb in Google Colab for Python-based analysis.
+
+## Dataset and Limitations
+
+The project uses 24 synthetic opportunity records for demonstration. Compatibility scores do not represent application acceptance probabilities.
+
+## Future Improvements
+
+Integration of verified opportunities, application deadlines and official application links.
+
+## Development Note
+
 Student portfolio project with AI-assisted development.
